@@ -1,0 +1,632 @@
+[
+ {
+  "order": 1,
+  "post_id": "2116432483717693636",
+  "kind": "backfill",
+  "x_date": "2026-10-31",
+  "x_views": 29254,
+  "x_likes": 408,
+  "image": "01_share_of_people_speaking_albanian_by_pro.jpg",
+  "images": [
+   "01_share_of_people_speaking_albanian_by_pro.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share of people speaking Albanian by province in Greece, according to the 1907 and 1928 censuses."
+ },
+ {
+  "order": 2,
+  "post_id": "2113518283685277832",
+  "kind": "backfill",
+  "x_date": "2026-10-23",
+  "x_views": 22526,
+  "x_likes": 285,
+  "image": "02_share_of_catholics_by_county_in_albania.jpg",
+  "images": [
+   "02_share_of_catholics_by_county_in_albania.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share of Catholics by county in Albania (2023) and by municipality in Kosovo."
+ },
+ {
+  "order": 3,
+  "post_id": "2114620545006215469",
+  "kind": "backfill",
+  "x_date": "2026-10-26",
+  "x_views": 16441,
+  "x_likes": 219,
+  "image": "03_share_of_the_population_in_the_western_a.jpg",
+  "images": [
+   "03_share_of_the_population_in_the_western_a.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share of the population in the western and eastern half of Albania, 1927-2023."
+ },
+ {
+  "order": 4,
+  "post_id": "2114258157145120814",
+  "kind": "backfill",
+  "x_date": "2026-10-25",
+  "x_views": 14675,
+  "x_likes": 209,
+  "image": "04_share_of_albanians_by_municipality_in_mo.jpg",
+  "images": [
+   "04_share_of_albanians_by_municipality_in_mo.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share of Albanians by municipality in Montenegro according to the 2023 census."
+ },
+ {
+  "order": 5,
+  "post_id": "2117504550915510626",
+  "kind": "backfill",
+  "x_date": "2026-11-03",
+  "x_views": 27823,
+  "x_likes": 180,
+  "image": "05_share_of_muslims_by_county_in_albania_an.jpg",
+  "images": [
+   "05_share_of_muslims_by_county_in_albania_an.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share of Muslims by county in Albania and by municipality in Kosovo, North Macedonia and Montenegro."
+ },
+ {
+  "order": 6,
+  "post_id": "2123317855307325804",
+  "kind": "backfill",
+  "x_date": "2026-11-19",
+  "x_views": 25665,
+  "x_likes": 161,
+  "image": "06_how_young_people_in_albania_would_feel_a.jpg",
+  "images": [
+   "06_how_young_people_in_albania_would_feel_a.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "How young people in Albania would feel about each group moving in next door, 2011."
+ },
+ {
+  "order": 7,
+  "post_id": "2108807240102944858",
+  "kind": "backfill",
+  "x_date": "2026-10-10",
+  "x_views": 7384,
+  "x_likes": 125,
+  "image": "07_albanian_ancestry_per_1_000_residents_by.jpg",
+  "images": [
+   "07_albanian_ancestry_per_1_000_residents_by.jpg"
+  ],
+  "ratio": 1.562,
+  "caption": "Albanian ancestry per 1,000 residents by county in the United States, 2020-2024."
+ },
+ {
+  "order": 8,
+  "post_id": "2120781138402955278",
+  "kind": "backfill",
+  "x_date": "2026-11-12",
+  "x_views": 22445,
+  "x_likes": 115,
+  "image": "08_ethnic_composition_of_six_towns_of_kosov.jpg",
+  "images": [
+   "08_ethnic_composition_of_six_towns_of_kosov.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Ethnic composition of six towns of Kosovo at each count from 1942 to 2024."
+ },
+ {
+  "order": 9,
+  "post_id": "2116794871998730336",
+  "kind": "backfill",
+  "x_date": "2026-11-01",
+  "x_views": 14629,
+  "x_likes": 106,
+  "image": "09_most_common_country_of_residence_of_mont.jpg",
+  "images": [
+   "09_most_common_country_of_residence_of_mont.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Most common country of residence of Montenegro's citizens abroad by municipality, 2023."
+ },
+ {
+  "order": 10,
+  "post_id": "2115345321207423239",
+  "kind": "backfill",
+  "x_date": "2026-10-28",
+  "x_views": 8449,
+  "x_likes": 94,
+  "image": "10_holders_of_ottoman_offices_born_in_alban.jpg",
+  "images": [
+   "10_holders_of_ottoman_offices_born_in_alban.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Holders of Ottoman offices born in Albanian lands or of Albanian origin."
+ },
+ {
+  "order": 11,
+  "post_id": "2122230689814733235",
+  "kind": "backfill",
+  "x_date": "2026-11-16",
+  "x_views": 9705,
+  "x_likes": 88,
+  "image": "11_share_of_citizens_with_a_surname_ending.jpg",
+  "images": [
+   "11_share_of_citizens_with_a_surname_ending.jpg"
+  ],
+  "ratio": 0.8,
+  "caption": "Share of citizens with a surname ending in -o by unit of family origin, Albania, 2008."
+ },
+ {
+  "order": 12,
+  "post_id": "2125129792533995607",
+  "kind": "backfill",
+  "x_date": "2026-11-24",
+  "x_views": 5373,
+  "x_likes": 83,
+  "image": "12_share_of_muslims_by_county_in_yugoslavia.jpg",
+  "images": [
+   "12_share_of_muslims_by_county_in_yugoslavia.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share of Muslims by county in Yugoslavia, 1931 census."
+ },
+ {
+  "order": 13,
+  "post_id": "2109169628895498592",
+  "kind": "backfill",
+  "x_date": "2026-10-11",
+  "x_views": 11094,
+  "x_likes": 75,
+  "image": "13_young_people_who_say_a_factor_is_importa.jpg",
+  "images": [
+   "13_young_people_who_say_a_factor_is_importa.jpg"
+  ],
+  "ratio": 1.91,
+  "caption": "Young people who say a factor is important when choosing a partner, Albania 2011 and 2024, Kosovo 2012 and 2024."
+ },
+ {
+  "order": 14,
+  "post_id": "2118606810940649788",
+  "kind": "backfill",
+  "x_date": "2026-11-06",
+  "x_views": 5416,
+  "x_likes": 70,
+  "image": "14_share_of_orthodox_christians_by_county_i.jpg",
+  "images": [
+   "14_share_of_orthodox_christians_by_county_i.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share of Orthodox Christians by county in Albania and by municipality in Kosovo, North Macedonia and Montenegro."
+ },
+ {
+  "order": 15,
+  "post_id": "2116070095797526581",
+  "kind": "backfill",
+  "x_date": "2026-10-30",
+  "x_views": 5931,
+  "x_likes": 69,
+  "image": "15_births_minus_deaths_by_ethnicity_in_nort.jpg",
+  "images": [
+   "15_births_minus_deaths_by_ethnicity_in_nort.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Births minus deaths by ethnicity in North Macedonia, 2010-2023."
+ },
+ {
+  "order": 17,
+  "post_id": "2113880670187692056",
+  "kind": "backfill",
+  "x_date": "2026-10-24",
+  "x_views": 4041,
+  "x_likes": 61,
+  "image": "17_share_of_muslim_households_in_the_ottoma.jpg",
+  "images": [
+   "17_share_of_muslim_households_in_the_ottoma.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share of Muslim households in the Ottoman registers of Albania and Kosovo, 1455-1591."
+ },
+ {
+  "order": 18,
+  "post_id": "2129109613521801258",
+  "kind": "backfill",
+  "x_date": "2026-12-05",
+  "x_views": 3236,
+  "x_likes": 58,
+  "image": "18_villages_of_southern_albania_by_land_sta.jpg",
+  "images": [
+   "18_villages_of_southern_albania_by_land_sta.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Villages of southern Albania by land status, c. 1850 (table of Panagiotis Aravantinos, 1857)."
+ },
+ {
+  "order": 19,
+  "post_id": "2120048085350920630",
+  "kind": "backfill",
+  "x_date": "2026-11-10",
+  "x_views": 6898,
+  "x_likes": 56,
+  "image": "19_share_of_women_aged_65_and_over_who_cann.jpg",
+  "images": [
+   "19_share_of_women_aged_65_and_over_who_cann.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share of women aged 65 and over who cannot read or write by municipality in Kosovo, 2024 census."
+ },
+ {
+  "order": 20,
+  "post_id": "2112793508440363218",
+  "kind": "backfill",
+  "x_date": "2026-10-21",
+  "x_views": 5212,
+  "x_likes": 55,
+  "image": "20_religious_composition_of_seven_albanian.jpg",
+  "images": [
+   "20_religious_composition_of_seven_albanian.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Religious composition of seven Albanian cities, 1918 to 2011."
+ },
+ {
+  "order": 21,
+  "post_id": "2118244423687680165",
+  "kind": "backfill",
+  "x_date": "2026-11-05",
+  "x_views": 9564,
+  "x_likes": 54,
+  "image": "21_share_of_people_who_could_not_read_or_wr.jpg",
+  "images": [
+   "21_share_of_people_who_could_not_read_or_wr.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share of people who could not read or write by age and sex in Albania, 1979 census."
+ },
+ {
+  "order": 22,
+  "post_id": "2126216159997333542",
+  "kind": "backfill",
+  "x_date": "2026-11-27",
+  "x_views": 3375,
+  "x_likes": 54,
+  "image": "22_share_of_households_that_reported_a_loss.jpg",
+  "images": [
+   "22_share_of_households_that_reported_a_loss.jpg"
+  ],
+  "ratio": 0.8,
+  "caption": "Share of households that reported a loss in a pyramid scheme by county in Albania, LSMS 2005 and 2008."
+ },
+ {
+  "order": 23,
+  "post_id": "2124405254502404492",
+  "kind": "backfill",
+  "x_date": "2026-11-22",
+  "x_views": 2878,
+  "x_likes": 47,
+  "image": "23_villages_of_albania_with_inhabitants_of.jpg",
+  "images": [
+   "23_villages_of_albania_with_inhabitants_of.jpg"
+  ],
+  "ratio": 0.8,
+  "caption": "Villages of Albania with inhabitants of two religions, 1927."
+ },
+ {
+  "order": 24,
+  "post_id": "2120418753108132313",
+  "kind": "backfill",
+  "x_date": "2026-11-11",
+  "x_views": 3549,
+  "x_likes": 45,
+  "image": "24_recipients_of_the_war_veterans_pension_p.jpg",
+  "images": [
+   "24_recipients_of_the_war_veterans_pension_p.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Recipients of the war veterans pension per 1,000 residents by municipality in Kosovo, June 2026."
+ },
+ {
+  "order": 25,
+  "post_id": "2125854570652057874",
+  "kind": "backfill",
+  "x_date": "2026-11-26",
+  "x_views": 2211,
+  "x_likes": 42,
+  "image": "25_share_of_households_that_own_a_bicycle_b.jpg",
+  "images": [
+   "25_share_of_households_that_own_a_bicycle_b.jpg"
+  ],
+  "ratio": 0.8,
+  "caption": "Share of households that own a bicycle by county in Albania, 2017-18."
+ },
+ {
+  "order": 26,
+  "post_id": "2121143528143380977",
+  "kind": "backfill",
+  "x_date": "2026-11-13",
+  "x_views": 3118,
+  "x_likes": 41,
+  "image": "26_persecuted_under_communism_per_1_000_peo.jpg",
+  "images": [
+   "26_persecuted_under_communism_per_1_000_peo.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Persecuted under communism per 1,000 people of each religious background, Albania 1944-1991."
+ },
+ {
+  "order": 27,
+  "post_id": "2110256220086919190",
+  "kind": "backfill",
+  "x_date": "2026-10-14",
+  "x_views": 5710,
+  "x_likes": 39,
+  "image": "27_religious_composition_of_the_city_of_tir.jpg",
+  "images": [
+   "27_religious_composition_of_the_city_of_tir.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Religious composition of the city of Tirana, 1918 to 2011."
+ },
+ {
+  "order": 28,
+  "post_id": "2124767406711038336",
+  "kind": "backfill",
+  "x_date": "2026-11-23",
+  "x_views": 1476,
+  "x_likes": 39,
+  "image": "28_chams_counted_in_albania_by_town_and_vil.jpg",
+  "images": [
+   "28_chams_counted_in_albania_by_town_and_vil.jpg"
+  ],
+  "ratio": 0.8,
+  "caption": "Chams counted in Albania by town and village, 1946."
+ },
+ {
+  "order": 29,
+  "post_id": "2111706342347944373",
+  "kind": "backfill",
+  "x_date": "2026-10-18",
+  "x_views": 3432,
+  "x_likes": 36,
+  "image": "29_development_index_in_percentile_by_settl.jpg",
+  "images": [
+   "29_development_index_in_percentile_by_settl.jpg"
+  ],
+  "ratio": 0.8,
+  "caption": "Development index (in percentile) by settlement in Albania, 1945 census."
+ },
+ {
+  "order": 30,
+  "post_id": "2117157261638336758",
+  "kind": "backfill",
+  "x_date": "2026-11-02",
+  "x_views": 2298,
+  "x_likes": 35,
+  "image": "30_residents_born_in_albania_per_1_000_inha.jpg",
+  "images": [
+   "30_residents_born_in_albania_per_1_000_inha.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Residents born in Albania per 1,000 inhabitants by province in Greece, 1928 census."
+ },
+ {
+  "order": 31,
+  "post_id": "2121505915354693888",
+  "kind": "backfill",
+  "x_date": "2026-11-14",
+  "x_views": 2583,
+  "x_likes": 33,
+  "image": "31_what_people_in_albania_were_doing_at_eac.jpg",
+  "images": [
+   "31_what_people_in_albania_were_doing_at_eac.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "What people in Albania were doing at each time of day, weekdays, 2010-11."
+ },
+ {
+  "order": 32,
+  "post_id": "2112074006887387345",
+  "kind": "backfill",
+  "x_date": "2026-10-19",
+  "x_views": 4781,
+  "x_likes": 32,
+  "image": "32_people_who_spoke_albanian_in_the_censuse.jpg",
+  "images": [
+   "32_people_who_spoke_albanian_in_the_censuse.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "People who spoke Albanian in the censuses of Turkey, 1935-1965."
+ },
+ {
+  "order": 33,
+  "post_id": "2128753671244554560",
+  "kind": "backfill",
+  "x_date": "2026-12-04",
+  "x_views": 4739,
+  "x_likes": 32,
+  "image": "33_largest_ethnic_community_other_than_alba.jpg",
+  "images": [
+   "33_largest_ethnic_community_other_than_alba.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Largest ethnic community other than Albanians by municipality, Kosovo, 2024 census."
+ },
+ {
+  "order": 34,
+  "post_id": "2110619178420023583",
+  "kind": "backfill",
+  "x_date": "2026-10-15",
+  "x_views": 2587,
+  "x_likes": 32,
+  "image": "34_political_prisoners_and_executed_per_1_0.jpg",
+  "images": [
+   "34_political_prisoners_and_executed_per_1_0.jpg"
+  ],
+  "ratio": 0.8,
+  "caption": "Political prisoners and executed per 1,000 inhabitants by district in Albania, 1945-1990."
+ },
+ {
+  "order": 35,
+  "post_id": "2119331586642726994",
+  "kind": "backfill",
+  "x_date": "2026-11-08",
+  "x_views": 2713,
+  "x_likes": 30,
+  "image": "35_median_age_of_the_population_at_each_cen.jpg",
+  "images": [
+   "35_median_age_of_the_population_at_each_cen.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Median age of the population at each census, Albania and Kosovo, 1945-2024."
+ },
+ {
+  "order": 36,
+  "post_id": "2126941732877238456",
+  "kind": "backfill",
+  "x_date": "2026-11-29",
+  "x_views": 2025,
+  "x_likes": 29,
+  "image": "36_communes_and_towns_of_albania_by_type_in.jpg",
+  "images": [
+   "36_communes_and_towns_of_albania_by_type_in.jpg"
+  ],
+  "ratio": 0.8,
+  "caption": "Communes and towns of Albania by type, INSTAT classification of 2011."
+ },
+ {
+  "order": 37,
+  "post_id": "2108082463612469475",
+  "kind": "backfill",
+  "x_date": "2026-10-08",
+  "x_views": 3176,
+  "x_likes": 26,
+  "image": "37_share_of_un_general_assembly_votes_ident.jpg",
+  "images": [
+   "37_share_of_un_general_assembly_votes_ident.jpg"
+  ],
+  "ratio": 1.143,
+  "caption": "Share of UN General Assembly votes identical to Albania's by country, 1956-1990 and 1991-2023."
+ },
+ {
+  "order": 38,
+  "post_id": "2127302933855285616",
+  "kind": "backfill",
+  "x_date": "2026-11-30",
+  "x_views": 1151,
+  "x_likes": 25,
+  "image": "38_households_keeping_pigs_among_households.jpg",
+  "images": [
+   "38_households_keeping_pigs_among_households.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Households keeping pigs among households with farm animals, by religion of the head, Albania, 2002-2012."
+ },
+ {
+  "order": 39,
+  "post_id": "2109894404538282226",
+  "kind": "backfill",
+  "x_date": "2026-10-13",
+  "x_views": 2028,
+  "x_likes": 23,
+  "image": "39_residents_born_in_albania_per_1_000_resi.jpg",
+  "images": [
+   "39_residents_born_in_albania_per_1_000_resi.jpg"
+  ],
+  "ratio": 0.8,
+  "caption": "Residents born in Albania per 1,000 residents by comune in Italy, 2025."
+ },
+ {
+  "order": 40,
+  "post_id": "2127666509770018964",
+  "kind": "backfill",
+  "x_date": "2026-12-01",
+  "x_views": 1420,
+  "x_likes": 23,
+  "image": "40_people_named_nevruz_or_novruz_by_calenda.jpg",
+  "images": [
+   "40_people_named_nevruz_or_novruz_by_calenda.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "People named Nevruz or Novruz by calendar day of birth, Albania."
+ },
+ {
+  "order": 41,
+  "post_id": "2121868303031562722",
+  "kind": "backfill",
+  "x_date": "2026-11-15",
+  "x_views": 1194,
+  "x_likes": 22,
+  "image": "41_share_of_people_who_spent_time_in_a_caf.jpg",
+  "images": [
+   "41_share_of_people_who_spent_time_in_a_caf.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share of people who spent time in a café, bar or restaurant on an average day, Albania 2010-11."
+ },
+ {
+  "order": 42,
+  "post_id": "2118969199431188828",
+  "kind": "backfill",
+  "x_date": "2026-11-07",
+  "x_views": 1918,
+  "x_likes": 21,
+  "image": "42_visitors_to_state_museums_castles_and_ar.jpg",
+  "images": [
+   "42_visitors_to_state_museums_castles_and_ar.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Visitors to state museums, castles and archaeological parks in Albania, 2025."
+ },
+ {
+  "order": 43,
+  "post_id": "2112431118406262981",
+  "kind": "backfill",
+  "x_date": "2026-10-20",
+  "x_views": 1809,
+  "x_likes": 21,
+  "image": "43_share_with_a_university_degree_by_age_an.jpg",
+  "images": [
+   "43_share_with_a_university_degree_by_age_an.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share with a university degree by age and sex, Albania 2023 and Kosovo 2024."
+ },
+ {
+  "order": 44,
+  "post_id": "2119693976512975151",
+  "kind": "backfill",
+  "x_date": "2026-11-09",
+  "x_views": 1779,
+  "x_likes": 21,
+  "image": "44_albanians_counted_in_the_censuses_of_the.jpg",
+  "images": [
+   "44_albanians_counted_in_the_censuses_of_the.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Albanians counted in the censuses of the Russian Empire, the Soviet Union and Ukraine, 1897-2001."
+ },
+ {
+  "order": 45,
+  "post_id": "2110981726495195141",
+  "kind": "backfill",
+  "x_date": "2026-10-16",
+  "x_views": 1280,
+  "x_likes": 20,
+  "image": "45_deaths_per_month_in_the_catholic_parish.jpg",
+  "images": [
+   "45_deaths_per_month_in_the_catholic_parish.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Deaths per month in the Catholic parish of Shkodër, 1906-1916, from the parish death register. The highest number of deaths came during the last month of the Montenegrin siege of Shkodër in 1913, when multiple people died of hunger."
+ },
+ {
+  "order": 46,
+  "post_id": "2117882036841017640",
+  "kind": "backfill",
+  "x_date": "2026-11-04",
+  "x_views": 1046,
+  "x_likes": 20,
+  "image": "46_occupations_with_the_highest_and_lowest.jpg",
+  "images": [
+   "46_occupations_with_the_highest_and_lowest.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Occupations with the highest and lowest share of women in Albania, 1989 census."
+ }
+]

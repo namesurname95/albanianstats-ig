@@ -1,0 +1,44 @@
+[
+ {
+  "order": 1,
+  "post_id": "2130203223021477952",
+  "kind": "fresh",
+  "x_date": "2026-12-08",
+  "x_views": 105236,
+  "x_likes": 409,
+  "image": "01_share_of_muslim_men_who_attend_religious.jpg",
+  "images": [
+   "01_share_of_muslim_men_who_attend_religious.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share of Muslim men who attend religious services at least once a week, by country, 2017-2023."
+ },
+ {
+  "order": 2,
+  "post_id": "2128391286977708062",
+  "kind": "fresh",
+  "x_date": "2026-12-03",
+  "x_views": 7048,
+  "x_likes": 65,
+  "image": "02_share_of_orthodox_christians_by_county_i.jpg",
+  "images": [
+   "02_share_of_orthodox_christians_by_county_i.jpg"
+  ],
+  "ratio": 1.333,
+  "caption": "Share of Orthodox Christians by county in Kosovo, censuses of 1921 and 1931."
+ },
+ {
+  "order": 3,
+  "post_id": "2129840836112482474",
+  "kind": "fresh",
+  "x_date": "2026-12-07",
+  "x_views": 6159,
+  "x_likes": 66,
+  "image": "03_villages_of_albania_by_the_ending_of_the.jpg",
+  "images": [
+   "03_villages_of_albania_by_the_ending_of_the.jpg"
+  ],
+  "ratio": 1.0,
+  "caption": "Villages of Albania by the ending of their name: the six most common endings."
+ }
+]
